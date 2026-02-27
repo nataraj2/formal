@@ -6,6 +6,7 @@ ___________                         .__
  \___  / \____/|__|  |__|_|  (____  /____/
      \/                    \/     \/          
 ```
+This branch tests AstraAI with AmSC models on Formal.
 
 Formal: Fortran mimetic abstraction language
 ============================================
@@ -108,4 +109,4 @@ Office of Advanced Scientific Computing Research under contract DE-AC02-05CH1123
 [`example/extended-gauss-divergence.F90`]: ./example/extended-gauss-divergence.F90
 [issue]: https://github.com/berkeleylab/formal/issues
 [pull request]: https://github.com/berkeleylab/formal/pulls
-[LICENSE.txt]: ./LICENSE.txt
+[LICENSE.txt]: ./LICENSE.txt 
